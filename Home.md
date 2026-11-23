@@ -2,6 +2,14 @@
 
 [Downloads auf Deutsch](https://xerolux.github.io/idm-heatpump-client/) · [Downloads in English](https://xerolux.github.io/idm-heatpump-client/en/) · [Latest release and changelog](https://github.com/Xerolux/idm-heatpump-client/releases/latest)
 
+## Windows-Installation
+
+Ab **v0.3.3** zeigt der Setup-Assistent bei der Neuinstallation die MIT-Lizenz. Wähle **Annehmen**, um fortzufahren. Updates über die App überspringen die Lizenzseite.
+
+## Windows installation
+
+Starting with **v0.3.3**, the setup wizard displays the MIT license during a fresh installation. Select **I Agree** to continue. In-app updates skip the license page.
+
 ## Updates beim Start
 
 Ab **v0.3.2** öffnet sich beim Start ein Fenster, sobald eine neuere Version verfügbar ist. Es zeigt den Changelog und bietet **Jetzt updaten** und **Später**. Mit **v0.3.1** findest du das Update unter **Updates** in der Titelleiste. Bei Linux-DEB und macOS öffnet die App den Ordner mit dem geprüften Paket zur manuellen Installation.
