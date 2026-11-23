@@ -18,6 +18,19 @@ Ab **v0.3.3** zeigt der Setup-Assistent bei der Neuinstallation die MIT-Lizenz. 
 
 Starting with **v0.3.3**, the setup wizard displays the MIT license during a fresh installation. Select **I Agree** to continue. In-app updates skip the license page.
 
+## Lizenzstufen ab v0.4.0 / License tiers from v0.4.0
+
+| Stufe / Tier | Funktionen / Features | Anlagen / Heat pumps |
+|---|---|---:|
+| **Free** | Live-Übersicht und einmalige Diagramm-Demo (bis 30 Min.) / Live overview and one-time chart demo (up to 30 min) | 1 |
+| **Standard** | Zusätzlich Diagramme und CSV-Export / Adds charts and CSV export | 1 |
+| **Pro** | Zusätzlich PDF und Druck ohne Wasserzeichen / Adds watermark-free PDF and printing | 1 |
+| **Ultra** | Pro mit weiteren lizenzierten Anlagenplätzen / Pro with extra licensed plant slots | 2–100 |
+
+Aktiviere deinen Code unter **Einstellungen → Freischaltung** und bestätige deine E-Mail. Der Code gilt für eine Desktop-Installation und eine Hauptversion. Nach dem täglichen Online-Check bleibt die Freischaltung bis zu 72 Stunden offline gültig, höchstens bis zum Ende des Testzeitraums. Die einmalige Diagramm-Demo startet online.
+
+Activate your code under **Settings → Activation** and confirm your email. A code covers one desktop installation and one major version. Following the daily online check, activation remains valid offline for up to 72 hours, capped by the trial end date. Start the one-time chart demo online.
+
 ## Updates beim Start
 
 Ab **v0.3.2** öffnet sich beim Start ein Fenster, sobald eine neuere Version verfügbar ist. Es zeigt den Changelog und bietet **Jetzt updaten** und **Später**. Mit **v0.3.1** findest du das Update unter **Updates** in der Titelleiste. Bei Linux-DEB und macOS öffnet die App den Ordner mit dem geprüften Paket zur manuellen Installation.
