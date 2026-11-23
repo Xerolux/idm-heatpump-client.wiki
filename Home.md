@@ -27,9 +27,9 @@ Starting with **v0.3.3**, the setup wizard displays the MIT license during a fre
 | **Pro** | Zusätzlich PDF und Druck ohne Wasserzeichen / Adds watermark-free PDF and printing | 1 |
 | **Ultra** | Pro mit weiteren lizenzierten Anlagenplätzen / Pro with extra licensed plant slots | 2–100 |
 
-Aktiviere deinen Code unter **Einstellungen → Freischaltung** und bestätige deine E-Mail. Der Code gilt für eine Desktop-Installation und eine Hauptversion. Nach dem täglichen Online-Check bleibt die Freischaltung bis zu 72 Stunden offline gültig, höchstens bis zum Ende des Testzeitraums. Die einmalige Diagramm-Demo startet online.
+Ab v0.4.1 zeigt der Client oben rechts deine Lizenzstufe. Klicke darauf, um die Freischaltung zu öffnen. Hast du bereits einen 32-stelligen Aktivierungscode von Xerolux, gib ihn mit der zugehörigen E-Mail-Adresse ein. Der anschließende achtstellige E-Mail-Code bestätigt deine Adresse. [Zur Kaufseite · Coming soon](https://license.xerolux.de/kaufen). Der Code gilt für eine Desktop-Installation und eine Hauptversion. Nach dem täglichen Online-Check bleibt die Freischaltung bis zu 72 Stunden offline gültig, höchstens bis zum Ende des Testzeitraums. Die einmalige Diagramm-Demo startet online.
 
-Activate your code under **Settings → Activation** and confirm your email. A code covers one desktop installation and one major version. Following the daily online check, activation remains valid offline for up to 72 hours, capped by the trial end date. Start the one-time chart demo online.
+Starting with v0.4.1, your license tier appears in the upper-right corner. Select it to open activation. If Xerolux has issued you a 32-character activation code, enter it with the associated email address. The eight-digit code sent to your inbox confirms that address. [Purchase page · Coming soon](https://license.xerolux.de/kaufen). A code covers one desktop installation and one major version. Following the daily online check, activation remains valid offline for up to 72 hours, capped by the trial end date. Start the one-time chart demo online.
 
 ## Updates beim Start
 
