@@ -2,6 +2,14 @@
 
 [Downloads auf Deutsch](https://xerolux.github.io/idm-heatpump-client/) · [Downloads in English](https://xerolux.github.io/idm-heatpump-client/en/) · [Latest release and changelog](https://github.com/Xerolux/idm-heatpump-client/releases/latest)
 
+## Für Anlagenbetreiber und Fachbetriebe
+
+Der Client ist für **Anlagenbetreiber, Heizungsbauer, Installateure und Servicetechniker** gedacht, die iDM-Wärmepumpen optimieren und Störungen eingrenzen wollen. Nutze Live-Werte, Diagramme, Störcodes und Register zur Fehlersuche. Vergleiche den Betrieb vor und nach einer Änderung und dokumentiere den Anlagenzustand mit CSV oder A4-Berichten. Halte wichtige Reglerwerte vor Anpassungen fest und sichere die lokalen Client-Einstellungen und Verbindungsprofile separat. [Anleitung zur Sicherung](https://github.com/Xerolux/idm-heatpump-client/blob/main/docs/USER-GUIDE.md#einstellungen-sichern)
+
+## For owners and professionals
+
+The client helps **heat pump owners, heating contractors, installers and service technicians** optimize iDM systems and troubleshoot faults. Use live readings, charts, fault codes and registers to investigate issues. Compare performance before and after an adjustment, document the system with CSV exports or A4 reports, and back up local client preferences and connection profiles separately. [Backup instructions](https://github.com/Xerolux/idm-heatpump-client/blob/main/docs/USER-GUIDE.md#back-up-settings)
+
 ## Windows-Installation
 
 Ab **v0.3.3** zeigt der Setup-Assistent bei der Neuinstallation die MIT-Lizenz. Wähle **Annehmen**, um fortzufahren. Updates über die App überspringen die Lizenzseite.
